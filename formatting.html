@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formatting Demo - My Learning Website</title>
+<!--<style>
+body {
+background-color: #e8f6f3; /* Background color for the page */
+font-family: 'Courier New', monospace;
+margin: 20px;
+}
+.styled-div {
+background-color: #d1f2eb;
+border: 2px solid #117a65;
+padding: 15px;
+margin: 20px 0;
+border-radius: 8px;
+font-family: Arial, sans-serif;
+color: #0b5345;
+text-align: center;
+font-weight: bold;
+}
+pre {
+background-color: #fff;
+border: 1px solid #ccc;
+padding: 10px;
+border-radius: 5px;
+}
+</style>-->
+</head>
+<body>
+<div class="container">
+<h1 id="formatting-heading" title="Formatting Examples">HTML Formatting Demonstrations</h1>
+<h2>Preformatted Text</h2>
+<p>The <code>&lt;pre&gt;</code> tag preserves both spaces and line breaks, which is perfect for displaying code or ASCII art:</p>
+<pre>
+function greet(name) {
+console.log("Hello, " + name + "!");
+}
+greet("World");
+</pre>
+<br>
+<h2>Demonstrating Non-Breaking Spaces</h2>
+<p>This sentence uses three blank spaces between words: Here &nbsp;&nbsp;&nbsp; there are &nbsp;&nbsp;&nbsp; spaces. Normal HTML would collapse these into one, but <code>&amp;nbsp;</code> forces the browser to render each one individually.</p>
+<br>
+<!-- Div with specific styling -->
+<div class="styled-div" title="A Styled Div Container">
+<p>This is a <code>&lt;div&gt;</code> element with custom styling. It has a different background color, a solid border, rounded corners, and centered bold text. Divs are fundamental block-level elements used to group other HTML elements for layout and styling purposes.</p>
+</div>
+<p>Notice how the entire page also has a light mint-green background applied to the <code>&lt;body&gt;</code> using CSS, contrasting with the white and lighter green elements within the content.</p>
+</div>
+</body>
+</html>
